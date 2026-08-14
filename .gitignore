@@ -1,0 +1,15 @@
+# Respaldos de base de datos (pesados, no deben publicarse)
+*.dump
+*.backup
+
+# Archivos de entorno / credenciales
+.env
+*.env
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de configuración de editores
+.vscode/
+.idea/
