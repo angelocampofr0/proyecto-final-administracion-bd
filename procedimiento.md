@@ -30,8 +30,8 @@ correctamente. Se confirmó revisando el archivo con:
 dir "C:\Users\gusta\Documents\proyecto_final_bd.dump"
 ```
 
-![Ejecución de pg_dump en CMD](../evidencias/01_pg_dump_ejecutado.png)
-![Archivo .dump generado](../evidencias/02_archivo_dump_generado.png)
+![Ejecución de pg_dump en CMD](/evidencias/01_pg_dump_ejecutado.png)
+![Archivo .dump generado](/evidencias/02_archivo_dump_generado.png)
 
 ## 3. Crear la base destino
 
@@ -55,7 +55,7 @@ pg_restore -U postgres -d proyecto_final_bd_restaurada "C:\Users\gusta\Documents
 **Resultado:** el comando pidió la contraseña y terminó sin mensajes de
 error.
 
-![Ejecución de pg_restore en CMD](../evidencias/03_pg_restore_ejecutado.png)
+![Ejecución de pg_restore en CMD](/evidencias/03_pg_restore_ejecutado.png)
 
 ## 5. Verificación de la restauración
 
@@ -64,7 +64,7 @@ Se confirmó visualmente en **DBeaver**: al refrescar la conexión, la base
 (`especialidades`, `pacientes`, `medicos`, `citas`, `pagos`) con todos sus
 registros, idénticos a los de la base original `proyecto_final_bd`.
 
-![Tablas y datos restaurados en DBeaver](../evidencias/04_dbeaver_tablas_restauradas.png)
+![Tablas y datos restaurados en DBeaver](/evidencias/04_dbeaver_tablas_restauradas.png)
 
 | Tabla           | Registros originales | Registros restaurados |
 |-----------------|----------------------|------------------------|
