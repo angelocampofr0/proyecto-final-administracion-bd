@@ -1,0 +1,11 @@
+"id_paciente","nombre","fecha_nacimiento","telefono","email"
+2,Luis Fernández Ruiz,1985-11-03,"6181234502",luis.fernandez@example.com
+3,María López Cano,2001-02-20,"6181234503",maria.lopez@example.com
+4,Carlos Ramírez Ortiz,1978-07-15,"6181234504",carlos.ramirez@example.com
+5,Sofía Herrera Nava,1995-09-30,"6181234505",sofia.herrera@example.com
+6,Jorge Delgado Salas,1966-01-08,"6181234506",jorge.delgado@example.com
+7,Paola Chávez Ibarra,2010-06-22,"6181234507",paola.chavez@example.com
+8,Ricardo Nava Peña,1992-12-01,"6181234508",ricardo.nava@example.com
+9,Daniela Soto Aguilar,1988-03-17,"6181234509",daniela.soto@example.com
+10,Fernando Vega Muñoz,1974-10-25,"6181234510",fernando.vega@example.com
+1,Ana Torres Medina,1990-04-12,"6181234501",ana.torres@example.com
