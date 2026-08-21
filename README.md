@@ -5,7 +5,7 @@
 **Proyecto:** Administración de una base de datos PostgreSQL — Clínica / Agenda de citas
 **Base de datos:** `proyecto_final_bd`
 **Integrantes:**
-- Ocampo Franco Gustavo
+- Ocampo Franco Angel Gustavo
 - Rodriguez Rivera Jose Antonio
 
 ## 2. Descripción breve del caso y objetivo de la base de datos
